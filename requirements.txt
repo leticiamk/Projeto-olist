@@ -1,0 +1,7 @@
+# Instalar com: pip install -r requirements.txt
+pandas
+numpy
+matplotlib
+seaborn
+# permite rodar notebooks (.ipynb) no VS Code
+ipykernel
